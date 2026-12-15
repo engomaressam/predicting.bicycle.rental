@@ -76,7 +76,7 @@ predicting.bicycle.rental/
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/predicting.bicycle.rental.git
+git clone https://github.com/engomaressam/predicting.bicycle.rental.git
 cd predicting.bicycle.rental
 
 # Install dependencies
